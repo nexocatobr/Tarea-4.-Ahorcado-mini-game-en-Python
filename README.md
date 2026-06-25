@@ -1,4 +1,5 @@
 # Tarea-4.-Ahorcado-mini-game-en-Python
+Carolina Fonseca
 
 # I. Ejercicios
 El algoritmo será un pequeño juego de ahorcado:
